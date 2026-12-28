@@ -1,0 +1,1 @@
+This project demonstrates an end-to-end ETL (Extract, Transform, Load) workflow using Python and Pandas for Cadbury sales, products, retailers, and inventory datasets. It focuses on data extraction, cleaning, transformation, and exploration, including handling missing values, removing duplicates, and improving data quality for further analysis.
